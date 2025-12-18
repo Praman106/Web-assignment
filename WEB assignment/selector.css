@@ -1,0 +1,13 @@
+.box{  /*class selector */
+    color: blueviolet;
+    align-items: center;
+}
+/*id selector */
+#external{
+    color: blue;
+    background-color: brown;
+}
+/*element(tag) selector */
+b{
+    color: red;
+}
